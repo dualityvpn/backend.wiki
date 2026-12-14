@@ -17,7 +17,7 @@ Environment variables:
 | `APP_VERSION` | The release name sent to Sentry |
 
 Groups of settings (`src/settings.py` has every key and its default;
-[`settings.example.toml`](https://github.com/dualityvpn/backend/blob/master/settings.example.toml) has the ones a self-hosted copy must set):
+[`selfhost/settings.example.toml`](https://github.com/dualityvpn/backend/blob/master/selfhost/settings.example.toml) has the ones a self-hosted copy must set):
 
 | Group | Keys | What they do |
 |---|---|---|

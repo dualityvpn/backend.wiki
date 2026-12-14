@@ -7,14 +7,14 @@ a host name with TLS in front of the API before anything outside the machine use
 VPN server built from [dualityvpn/node](https://github.com/dualityvpn/node/wiki).
 
 ```
-cp settings.example.toml settings.toml
+cp selfhost/settings.example.toml settings.toml
 # set JWT_SECRET, MANAGEMENT_USER, MANAGEMENT_PASSWORD and DISCOVERY_KEY in it
-docker compose -f docker-compose.selfhost.yml up --build
+docker compose -f selfhost/compose.yml up --build
 ```
 
 The API answers on `http://127.0.0.1:15001`; `/docs` lists every endpoint. The compose file is
-[`docker-compose.selfhost.yml`](https://github.com/dualityvpn/backend/blob/master/docker-compose.selfhost.yml),
-the settings to fill in are in [`settings.example.toml`](https://github.com/dualityvpn/backend/blob/master/settings.example.toml).
+[`selfhost/compose.yml`](https://github.com/dualityvpn/backend/blob/master/selfhost/compose.yml),
+the settings to fill in are in [`selfhost/settings.example.toml`](https://github.com/dualityvpn/backend/blob/master/selfhost/settings.example.toml).
 
 The full text is [`docs/SELF_HOSTING.md`](https://github.com/dualityvpn/backend/blob/master/docs/SELF_HOSTING.md) in the repository. It stays there because the code, CI or tests refer to it by that path; this page is its summary.
 

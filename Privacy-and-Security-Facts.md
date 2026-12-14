@@ -32,7 +32,7 @@ Passwords and tokens:
 What is logged:
 
 - No log line holds an e-mail address, a client address, a network name, a Telegram id, a
-  device token, a credential or a request body. `test/sdk/test_log_privacy.py` checks every
+  device token, a credential or a request body. `tests/sdk/test_log_privacy.py` checks every
   logging call in `src/` against that list.
 - The access log line holds the method, path, status and duration, not the client address
   (`src/sdk/web/middleware.py`). The nginx of the compose file writes no request log
@@ -60,7 +60,7 @@ Which other services receive data, each only when it is configured:
 | Apple Push Notification service | Push messages to Apple device tokens |
 | Postmark | The recipient's e-mail address and the message |
 | Sentry, Elastic APM, Logstash | Errors and traces, as above |
-| GitHub | The download of the country and ASN databases (`downloads.lock`) when the `geoip-init` container starts and the volume does not hold them yet. Lookups are local; no request address is sent to a geolocation service |
+| GitHub | The download of the country and ASN databases (`deps/downloads.lock`) when the `geoip-init` container starts and the volume does not hold them yet. Lookups are local; no request address is sent to a geolocation service |
 
 Known weaknesses, stated as they are in the code:
 
